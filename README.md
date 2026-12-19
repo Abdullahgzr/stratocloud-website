@@ -2,7 +2,7 @@
 
 StratoCloud is a modern, responsive 5-page cloud hosting website built using HTML5, CSS3, JavaScript, and Bootstrap 5. It was created as a first-semester web development project to showcase how a real cloud infrastructure provider presents its hosting plans, domain search tools, server status updates, and customer support. The site is hosted on GitHub and deployed live using Vercel.
 
-**Live Website:** [https://stratocloud-website.vercel.app](https://stratocloud-website.vercel.app)
+**Live Website:** [https://stratocloud-website.vercel.app](https://stratocloud-website-project.vercel.app)
 
 ---
 
